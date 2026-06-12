@@ -1,0 +1,21 @@
+body{
+background-color: antiquewhite;
+color: black;
+}
+.profile{
+list-style: none;     display: flex; 
+    gap: 25px;   
+}
+span{
+    color: brown;
+}
+
+.profile a:hover{
+
+    color: crimson;
+}
+
+button:hover{
+    background-color: rgb(236, 174, 41);
+    color: blue;
+}
